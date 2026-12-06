@@ -23,7 +23,7 @@ def test_get_ip_address_returns_string():
 
 
 def test_get_cpu_temp_with_mock(monkeypatch):
-    monkeypatch.setattr('psutil.sensors_temperatures', lambda: {'cpu_thermal': [_T(42.5)]})
+    monkeypatch.setattr('psutil.sensors_temperatures', lambda: {'cpu_thermal': [_T(42.5)]}, raising=False)
     assert get_cpu_temp() == '42.5'
 
 

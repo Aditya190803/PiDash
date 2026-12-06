@@ -4,4 +4,4 @@ gunicorn
 python-dotenv
 prometheus_client
 Flask-WTF
-Werkzeug<3.0.0
+Werkzeug>=3.1
